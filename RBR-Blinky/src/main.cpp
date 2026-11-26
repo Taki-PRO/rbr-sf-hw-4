@@ -1,3 +1,18 @@
+/**
+ * @file main.cpp
+ * @author [Your Name]
+ * @brief Homework 4.2: button-controlled Blinky
+ * @details Blinks LED_BUILTIN with a cycle time and duty rate set by 3 buttons:
+ * BUTTON_1 adds 100 ms to the cycle, BUTTON_2 removes 100 ms (minimum 100 ms),
+ * BUTTON_3 steps the duty rate 50% -> 75% -> 0% -> 25% -> 50%.
+ * Timing uses millis() instead of delay(), so buttons are read on every loop().
+ * All pins come from board.h.
+ * @version 1.0.0
+ * @date 2026-11-27
+ *
+ * @copyright Copyright (c) 2026 Red Bird Racing
+ */
+
 #include <Arduino.h>
 #include "board.h"
 
