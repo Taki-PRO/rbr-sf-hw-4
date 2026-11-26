@@ -1,6 +1,6 @@
 /**
  * @file main.cpp
- * @author [Your Name]
+ * @author Takshil Bulchandani
  * @brief Homework 4.2: button-controlled Blinky
  * @details Blinks LED_BUILTIN with a cycle time and duty rate set by 3 buttons:
  * BUTTON_1 adds 100 ms to the cycle, BUTTON_2 removes 100 ms (minimum 100 ms),
